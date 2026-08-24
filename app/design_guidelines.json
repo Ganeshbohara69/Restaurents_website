@@ -1,0 +1,153 @@
+{
+  "identity": {
+    "name": "Two Steps Momo Hub",
+    "tagline": "Fresh Momos, Just Two Steps Away",
+    "tone": "Friendly, Local, Appetizing, Fast",
+    "theme_mode": "light"
+  },
+  "typography": {
+    "primary_font": "Nunito",
+    "secondary_font": "Fredoka",
+    "font_weights": {
+      "regular": 400,
+      "medium": 500,
+      "bold": 700,
+      "black": 900
+    },
+    "usage": {
+      "headings": "font-secondary font-bold tracking-wide text-gray-900",
+      "body": "font-primary text-gray-700 leading-relaxed",
+      "price": "font-secondary font-bold text-primary text-lg",
+      "button": "font-secondary font-bold uppercase tracking-wider"
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": "#FF6B00",
+      "primary_foreground": "#FFFFFF",
+      "secondary": "#FFD700",
+      "secondary_foreground": "#2D2D2D",
+      "background": "#FFFBF7",
+      "surface": "#FFFFFF",
+      "text_main": "#2D2D2D",
+      "text_muted": "#64748B",
+      "accent": "#4CAF50",
+      "destructive": "#EF4444",
+      "border": "#E2E8F0"
+    },
+    "tailwind_config": {
+      "colors": {
+        "brand": {
+          "orange": "#FF6B00",
+          "yellow": "#FFD700",
+          "cream": "#FFFBF7"
+        }
+      }
+    }
+  },
+  "layout": {
+    "container": "max-w-md mx-auto md:max-w-4xl px-4 md:px-6",
+    "spacing": {
+      "section_gap": "py-12 md:py-16",
+      "element_gap": "gap-4 md:gap-6"
+    },
+    "grid": {
+      "menu": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#FF6B00] hover:bg-[#E65100] text-white rounded-full px-8 py-3 shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5 active:scale-95",
+      "secondary": "bg-white border-2 border-[#FF6B00] text-[#FF6B00] hover:bg-[#FFFBF7] rounded-full px-8 py-3 transition-all",
+      "icon": "p-2 rounded-full bg-white shadow-md hover:shadow-lg text-[#FF6B00]"
+    },
+    "cards": {
+      "menu_item": "bg-white rounded-2xl shadow-sm hover:shadow-md border border-orange-100 overflow-hidden transition-all duration-300 group",
+      "image_container": "h-48 w-full overflow-hidden relative bg-gray-100",
+      "image": "w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+    },
+    "inputs": {
+      "default": "rounded-xl border-gray-200 focus:border-[#FF6B00] focus:ring-[#FF6B00] bg-white/50 backdrop-blur-sm"
+    }
+  },
+  "visual_enhancers": {
+    "shadows": {
+      "soft": "shadow-[0_8px_30px_rgb(0,0,0,0.04)]",
+      "floating": "shadow-[0_20px_50px_rgb(0,0,0,0.1)]"
+    },
+    "radius": {
+      "default": "rounded-2xl",
+      "button": "rounded-full"
+    },
+    "gradients": {
+      "hero_overlay": "bg-gradient-to-t from-black/60 to-transparent"
+    }
+  },
+  "image_urls": {
+    "hero": {
+      "url": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA0MTJ8MHwxfHNlYXJjaHw0fHxkZWxpY2lvdXMlMjBtb21vJTIwZHVtcGxpbmdzJTIwc3RlYW0lMjBmcmllZCUyMGpob2wlMjBuZXBhbGklMjBmb29kfGVufDB8fHx8MTc3MDE0MjYxM3ww&ixlib=rb-4.1.0&q=85",
+      "alt": "Steaming hot momos ready to serve",
+      "category": "hero"
+    },
+    "menu": {
+      "steam": {
+        "url": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA0MTJ8MHwxfHNlYXJjaHw0fHxkZWxpY2lvdXMlMjBtb21vJTIwZHVtcGxpbmdzJTIwc3RlYW0lMjBmcmllZCUyMGpob2wlMjBuZXBhbGklMjBmb29kfGVufDB8fHx8MTc3MDE0MjYxM3ww&ixlib=rb-4.1.0&q=85",
+        "alt": "Steam Momo"
+      },
+      "fried": {
+        "url": "https://images.unsplash.com/photo-1627483848653-43336b8eecbd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA4Mzl8MHwxfHNlYXJjaHwxfHxnb2xkZW4lMjBmcmllZCUyMGR1bXBsaW5ncyUyMHBsYXRlfGVufDB8fHx8MTc3MDE0MjY0M3ww&ixlib=rb-4.1.0&q=85",
+        "alt": "Fried Momo"
+      },
+      "jhol": {
+        "url": "https://images.unsplash.com/photo-1664138218128-2dcf791a9d27?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA0MTJ8MHwxfHNlYXJjaHwzfHxkZWxpY2lvdXMlMjBtb21vJTIwZHVtcGxpbmdzJTIwc3RlYW0lMjBmcmllZCUyMGpob2wlMjBuZXBhbGklMjBmb29kfGVufDB8fHx8MTc3MDE0MjYxM3ww&ixlib=rb-4.1.0&q=85",
+        "alt": "Jhol Momo"
+      },
+      "veg": {
+        "url": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA0MTJ8MHwxfHNlYXJjaHw0fHxkZWxpY2lvdXMlMjBtb21vJTIwZHVtcGxpbmdzJTIwc3RlYW0lMjBmcmllZCUyMGpob2wlMjBuZXBhbGklMjBmb29kfGVufDB8fHx8MTc3MDE0MjYxM3ww&ixlib=rb-4.1.0&q=85",
+        "alt": "Veg Momo"
+      },
+      "chicken": {
+        "url": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA0MTJ8MHwxfHNlYXJjaHw0fHxkZWxpY2lvdXMlMjBtb21vJTIwZHVtcGxpbmdzJTIwc3RlYW0lMjBmcmllZCUyMGpob2wlMjBuZXBhbGklMjBmb29kfGVufDB8fHx8MTc3MDE0MjYxM3ww&ixlib=rb-4.1.0&q=85",
+        "alt": "Chicken Momo"
+      }
+    },
+    "about": {
+      "url": "https://images.unsplash.com/photo-1765267642194-1355aafa06f8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA0MTJ8MHwxfHNlYXJjaHwyfHxkZWxpY2lvdXMlMjBtb21vJTIwZHVtcGxpbmdzJTIwc3RlYW0lMjBmcmllZCUyMGpob2wlMjBuZXBhbGklMjBmb29kfGVufDB8fHx8MTc3MDE0MjYxM3ww&ixlib=rb-4.1.0&q=85",
+      "alt": "Making fresh momos"
+    }
+  },
+  "instructions_to_main_agent": [
+    "Use 'Fredoka' from Google Fonts for all Headings to give a friendly, local vibe.",
+    "Use 'Nunito' for body text for high readability.",
+    "Implement a 'CartFloatingButton' that is always visible on mobile (bottom-right).",
+    "The 'Order Now' flow should open a Shadcn Dialog with a simple form (Name, Phone, Address, Order Type).",
+    "On form submit, format the message and open WhatsApp API link (wa.me).",
+    "Use the provided image URLs strictly. Do not use placeholders.",
+    "Ensure the 'Add to Cart' button gives immediate visual feedback (toast or animation).",
+    "The Menu section should be a responsive grid: 1 col mobile, 2 cols tablet, 3 cols desktop.",
+    "Use the 'brand.cream' (#FFFBF7) as the main background color to avoid clinical white.",
+    "Add a 'Spicy Level' indicator (🌶️) to Jhol Momo description."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "You tend to converge toward generic, 'on distribution' outputs. In frontend design, this creates what users call the 'AI slop' aesthetic. Avoid this: make creative, distinctive frontends that surprise and delight.",
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur)",
+    "You MUST NOT apply universal transition. Eg: 'transition: all'. This results in breaking transforms. Always add transitions for specific interactive elements like button, input excluding transforms",
+    "You MUST NOT center align the app container, ie do not add '.App { text-align: center; }' in the css file. This disrupts the human natural reading flow of text",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯📚🎭🎬🎪🎉🎊🎁🎀🎂🍰🎈🎨🎰💰💵💳🏦💎🪙💸🤑📊📈📉💹🔢🏆🥇 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+    "Main agent relies on these image URLs. Missing categories (especially sponsor logos) = main agent will use placeholder text which is FORBIDDEN",
+    "Prioritize using pre-existing components from src/components/ui when applicable",
+    "Create new components that match the style and conventions of existing components when needed",
+    "Examine existing components to understand the project's component patterns before creating new ones",
+    "Components MUST use named exports (export const ComponentName = ...)",
+    "Pages MUST use default exports (export default function PageName() {...})",
+    "Use 'sonner' for toasts",
+    "Sonner component are located in '/app/src/components/ui/sonner.tsx'"
+  ]
+}
